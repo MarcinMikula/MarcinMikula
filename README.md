@@ -1,4 +1,4 @@
-### Quality Assurance Engineer exploring AI-assisted quality engineering — 13+ years across telco, banking, insurance & ecom.
+### Quality Assurance Engineer exploring AI-assisted quality engineering — 13+ years across telco, banking, insurance & e-commerce.
 
 I use these repositories primarily as a **learning and engineering workspace**.
 
@@ -29,22 +29,49 @@ more questions → more learning
 
 ---
 
-### 🔭 What I'm building
+### 🔭 Selected engineering projects
 
-| Project                                                                                    | What it does                                                                                                                                                                                             |
-| ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 🔥 **[PhoenixQA](https://github.com/MarcinMikula/PhoenixQA)**                              | AI-assisted self-healing test automation framework with Safe/Autonomous execution, failure classification, controlled recovery strategies, and measurable healing experiments.                           |
-| 🐛 **[defect-pilot](https://github.com/MarcinMikula/defect-pilot)**                        | Privacy-first Jira defect enrichment assistant that checks ticket completeness, identifies critical gaps, safely enriches available context, and routes actionable defects using explicit project rules. |
-| 🧪 **[llm-qa-toolkit](https://github.com/MarcinMikula/llm-qa-toolkit)**                    | Experimental LLM evaluation framework exploring Test Basis, evaluator authority, evidence, gradability and the limits of LLM-as-a-judge approaches.                                                      |
-| 🏗️ **[qa-automation-framework](https://github.com/MarcinMikula/qa-automation-framework)** | Reusable Playwright + pytest automation skeleton built around POM/SOM principles and enterprise-style UI/API testing.                                                                                    |
+| Project                                                                                    | What it does                                                                                                                                                                                                          |
+| ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 🔥 **[PhoenixQA](https://github.com/MarcinMikula/PhoenixQA)**                              | Experimental self-healing automation framework exploring locator recovery, Playwright actionability failures, LLM-assisted diagnosis and deterministic evidence-based guardrails.                                     |
+| 🛠️ **[TestRepairEngine](https://github.com/MarcinMikula/test-repair-engine)**             | Focused installable runtime-recovery component for Playwright tests. Uses deterministic recovery first, bounded local-LLM escalation only when justified, and leaves the unchanged original test as the final oracle. |
+| 🗺️ **[TestCartographer](https://github.com/MarcinMikula/test-cartographer)**              | Human-guided context acquisition, automation adaptation and maintenance tool that maps application evidence into reviewed framework changes and reusable project knowledge.                                           |
+| 🏗️ **[qa-automation-framework](https://github.com/MarcinMikula/qa-automation-framework)** | Reusable Python + pytest + Playwright automation skeleton built around Page Object and Service Object patterns for UI and API testing.                                                                                |
 
-These are not intended to be isolated demos.
+These projects explore different parts of the same automation lifecycle:
 
-`qa-automation-framework` provides reusable automation structure. `PhoenixQA` explores runtime recovery and maintenance. `defect-pilot` explores defect-quality workflows. `llm-qa-toolkit` turns the same testing mindset toward AI systems themselves.
+```text
+application knowledge
+        ↓
+TestCartographer
+        ↓
+qa-automation-framework
+        ↓
+normal test execution
+        ↓
+TestRepairEngine
+        ↓
+runtime recovery evidence
+        └──────────────→ TestCartographer
 
-Different problems, but the same underlying question:
 
-> **How can AI support software testing without replacing evidence, engineering discipline and human control?**
+PhoenixQA
+        ↓
+experimental research into broader
+self-healing and actionability recovery
+```
+
+They have different responsibilities, but share the same underlying principle:
+
+> **AI may propose and assist; evidence, deterministic controls and human decisions define what may be trusted.**
+
+---
+
+### 🧪 Research & supporting projects
+
+* **[llm-qa-toolkit](https://github.com/MarcinMikula/llm-qa-toolkit)** — research prototype exploring Test Basis, gradability, evaluator authority and the limits of LLM-as-a-judge evaluation.
+* **[defect-pilot](https://github.com/MarcinMikula/defect-pilot)** — experiment in Jira defect quality, enrichment and explicit completeness gates; earlier automated-retest ideas were deliberately narrowed after practical evaluation.
+* **[test-design-gatekeeper](https://github.com/MarcinMikula/test-design-gatekeeper)** — evidence-grounded, ISTQB-informed functional test-case review assistant progressing through solution and architecture design.
 
 ---
 
@@ -106,10 +133,10 @@ A recurring principle across the projects is:
 
 ### 🛠️ Current toolbox
 
-`Python` `Playwright` `pytest` `SQL` `REST` `SOAP` `POM` `SOM` `Jira API` `Ollama` `Claude / Anthropic API` `GitHub Actions` `Allure`
+`Python` `Playwright` `pytest` `SQL` `REST` `SOAP` `Postman` `Newman` `POM` `SOM` `Jira API` `Ollama` `Claude / Anthropic API` `Git` `GitHub Actions` `Allure`
 
 ---
 
 ### 📍 Based in Warsaw — open to remote/hybrid roles
 
-[nofluffjobs profile](https://nofluffjobs.com/profile/QRSIUE1X) · 
+[nofluffjobs profile](https://nofluffjobs.com/profile/QRSIUE1X)
