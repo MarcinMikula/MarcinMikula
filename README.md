@@ -136,7 +136,3 @@ A recurring principle across the projects is:
 `Python` `Playwright` `pytest` `SQL` `REST` `SOAP` `Postman` `Newman` `POM` `SOM` `Jira API` `Ollama` `Claude / Anthropic API` `Git` `GitHub Actions` `Allure`
 
 ---
-
-### 📍 Based in Warsaw — open to remote/hybrid roles
-
-[nofluffjobs profile](https://nofluffjobs.com/profile/QRSIUE1X)
